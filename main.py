@@ -1,0 +1,1 @@
+print("I'm late because the office lift stopped on every floor to reconsider its career, and I got out to give it space.")
